@@ -1,0 +1,20 @@
+SMSVault backs up, searches and exports your own SMS messages — fully offline and private.
+
+Features:
+* Full backup — every SMS on your phone (inbox + sent) saved in one tap
+* Instant search — find old messages by number or text
+* Export to Downloads — backup saved as a JSON file in Downloads/SMSVault/, easy to copy anywhere
+* Private by design — the app has no internet permission at all; your messages never leave your phone unless you export them yourself
+* At a glance — total message count and last backup time on the home screen
+* Dark, simple UI with Bengali labels and big readable text
+
+How to use:
+1. Open SMSVault and allow the SMS permission (needed to read your own messages for backup).
+2. Tap the backup button — your backup is saved to Downloads/SMSVault/.
+3. Use the search box anytime to find an old message.
+
+SMSVault only reads your own SMS through Android's official SMS provider. It never sends, deletes or intercepts messages, and it cannot see WhatsApp or Messenger chats — those are not SMS.
+
+No ads, no trackers, no account, no internet permission.
+
+Made by Nayon Ahamed (NayonCodeX).
