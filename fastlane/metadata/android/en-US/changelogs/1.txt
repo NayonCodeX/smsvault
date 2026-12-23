@@ -1,0 +1,1 @@
+First release: one-tap SMS backup to Downloads/SMSVault/ as JSON, instant search by number or text, dark Bengali UI. Fully offline — no internet permission, no ads, no trackers.
